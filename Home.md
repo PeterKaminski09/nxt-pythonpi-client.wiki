@@ -1,0 +1,16 @@
+# Getting started
+To get started, go ahead and download the client code onto your raspberry pi.
+
+1. Open the terminal application
+2. Cd into the home directory: cd
+3. Clone the code from github: git clone https://github.com/PeterKaminski09/nxt-pythonpi-client.git
+4. Cd into the client code directory: cd nxt-pythonpi-client
+5. Run the setup script: sh setup.sh
+
+All the initial installation will now run in the background. The Raspberry Pi will restart once it’s finished. From this point on, your raspberry pi will run the client code whenever it's booted up
+
+# Pairing the NXT with the Raspberry Pi
+
+The relationship between an NXT and a Raspberry Pi is many to one. That means the Pi can coordinate code for several NXTs. However, it is best to only register the NXT with a single Raspberry Pi.
+
+1. Open up the client.py script and modify the array of addresses to include an entry for each NXT you'd like to pair with the Raspberry Pi.
