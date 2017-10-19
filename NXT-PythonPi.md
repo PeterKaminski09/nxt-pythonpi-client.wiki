@@ -13,4 +13,7 @@ All the initial installation will now run in the background. The Raspberry Pi wi
 
 The relationship between an NXT and a Raspberry Pi is many to one. That means the Pi can coordinate code for several NXTs. However, it is best to only register the NXT with a single Raspberry Pi.
 
-1. Open up the client.py script and modify the array of addresses to include an entry for each NXT you'd like to pair with the Raspberry Pi.
+1. Open up mac_addresses.txt and modify the file so that each line is the MAC address of an NXT you wish to pair with the Raspberry Pi
+2. From the NXT, make sure that Bluetooth is turned on and visible
+3. From the Raspberry Pi, make sure you go pair the Raspberry Pi to the NXT via the Bluetooth interface
+
