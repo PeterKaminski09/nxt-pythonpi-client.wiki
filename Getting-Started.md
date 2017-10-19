@@ -1,5 +1,6 @@
 To get started, go ahead and download the client code onto your raspberry pi.
 
+# Downloading the code
 1. Open the terminal application
 2. Cd into the home directory: cd
 3. Clone the code from github: git clone https://github.com/PeterKaminski09/nxt-pythonpi-client.git
