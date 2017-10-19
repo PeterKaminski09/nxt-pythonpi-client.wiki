@@ -6,6 +6,7 @@ To get started, go ahead and download the client code onto your raspberry pi.
 3. Clone the code from github: git clone https://github.com/PeterKaminski09/nxt-pythonpi-client.git
 4. Cd into the client code directory: cd nxt-pythonpi-client
 5. Run the setup script: sh setup.sh
+_It's very important for the functionality of the cron job that the code is downloaded to the /home/pi directory as /home/pi/nxt-pythonpi-client_
 
 All the initial installation will now run in the background. The Raspberry Pi will restart once it’s finished. From this point on, your raspberry pi will run the client code whenever it's booted up
 
