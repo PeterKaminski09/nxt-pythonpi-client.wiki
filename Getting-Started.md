@@ -1,4 +1,3 @@
-# Getting started
 To get started, go ahead and download the client code onto your raspberry pi.
 
 1. Open the terminal application
